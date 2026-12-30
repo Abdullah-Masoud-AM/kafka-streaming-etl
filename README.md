@@ -50,6 +50,11 @@ Check the number of records stored in MySQL:
 docker compose exec mysql mysql -uroot -p -D tolldata -e "SELECT COUNT(*) FROM livetolldata;"
 ```
 
+## Project Resources
+
+- **GitHub Repository:** https://github.com/Abdullah-Masoud-AM/kafka-streaming-etl
+- **Docker Hub:** https://hub.docker.com/repository/docker/abdullah0155/kafka-streaming-etl/general
+
 ## Learning Objectives
 - Understanding real-time data streaming.
 - Working with Kafka producers and consumers.
