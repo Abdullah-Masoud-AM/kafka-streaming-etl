@@ -18,19 +18,6 @@ It simulates vehicle traffic data and streams it through Kafka, where a Python c
 - Docker & Docker Compose
 - Linux / Bash
 
-## Project Structure
-```text
-kafka-streaming-etl/
-├── app/
-│   ├── producer/
-│   └── consumer/
-├── mysql/
-│   └── init/
-├── docker-compose.yml
-├── .env.example
-└── README.md
-```
-
 ## How to Run
 
 1. Clone the repository:
