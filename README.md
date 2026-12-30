@@ -35,7 +35,7 @@ kafka-streaming-etl/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/kafka-streaming-etl.git
+   git clone https://github.com/Abdullah-Masoud-AM/kafka-streaming-etl.git
    ```
 
 2. Navigate to the project directory:
